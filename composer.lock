@@ -3110,12 +3110,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/peppermint-digital/peppermint-changelog.git",
-                "reference": "95984060527874c9b3ef97115bfd67277ed5485a"
+                "reference": "6ca8b3c93a1bfc4e12dd1b167a14a9ee634a240f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/peppermint-digital/peppermint-changelog/zipball/95984060527874c9b3ef97115bfd67277ed5485a",
-                "reference": "95984060527874c9b3ef97115bfd67277ed5485a",
+                "url": "https://api.github.com/repos/peppermint-digital/peppermint-changelog/zipball/6ca8b3c93a1bfc4e12dd1b167a14a9ee634a240f",
+                "reference": "6ca8b3c93a1bfc4e12dd1b167a14a9ee634a240f",
                 "shasum": ""
             },
             "require": {
@@ -3123,6 +3123,11 @@
                 "illuminate/support": "^11.0|^12.0|^13.0",
                 "php": "^8.2",
                 "symfony/yaml": "^6.0|^7.0|^8.0"
+            },
+            "require-dev": {
+                "inertiajs/inertia-laravel": "^2.0|^3.0",
+                "orchestra/testbench": "^9.0|^10.0|^11.0",
+                "pestphp/pest": "^3.0|^4.0"
             },
             "default-branch": true,
             "type": "library",
@@ -3138,6 +3143,16 @@
                     "Peppermint\\Changelog\\": "src/"
                 }
             },
+            "autoload-dev": {
+                "psr-4": {
+                    "Peppermint\\Changelog\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "test": [
+                    "pest"
+                ]
+            },
             "license": [
                 "MIT"
             ],
@@ -3148,7 +3163,7 @@
                 }
             ],
             "description": "File-based changelog system for Laravel with per-user read tracking and modal notifications. Ships React + shadcn/ui frontend stubs.",
-            "time": "2026-09-17T12:08:47+00:00"
+            "time": "2026-12-09T19:29:57+00:00"
         },
         {
             "name": "phpoption/phpoption",
